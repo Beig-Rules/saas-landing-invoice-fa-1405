@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فاکتوریار | SaaS فاکتور آنلاین</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#999;--accent:#fff;--border:#333}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555;--accent:#000;--border:#ddd}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--fg);line-height:1.8}
+.container{max-width:960px;margin:auto;padding:1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid var(--border)}
+.hero{text-align:center;padding:4rem 1rem}
+.hero h1{font-size:2.6rem;margin-bottom:1rem}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin:2rem 0}
+.card{border:1px solid var(--border);padding:1.5rem;border-radius:10px}
+.pricing{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin:2rem 0}
+.plan{border:1px solid var(--border);padding:2rem;border-radius:10px;text-align:center;min-width:220px}
+.btn{background:var(--accent);color:var(--bg);padding:1rem 2rem;text-decoration:none;border-radius:6px;font-weight:700;display:inline-block}
+.toggle{background:none;border:1px solid var(--border);color:inherit;padding:.5rem 1rem;border-radius:4px;cursor:pointer}
+footer{text-align:center;padding:2rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>فاکتوریار</strong>
+<button class="toggle" id="theme">تم روشن</button>
+</header>
+<section class="hero">
+<h1>فاکتور آنلاین در چند ثانیه</h1>
+<p>صدور، ارسال و پیگیری پرداخت — مناسب کسب‌وکارهای کوچک و متوسط ایران</p>
+<a href="#pricing" class="btn" style="margin-top:1.5rem">شروع رایگان</a>
+</section>
+<section class="features">
+<div class="card"><h3>صدور سریع</h3><p>فاکتور حرفه‌ای با لوگوی خود</p></div>
+<div class="card"><h3>پیگیری پرداخت</h3><p>اطلاع وضعیت پرداخت در لحظه</p></div>
+<div class="card"><h3>گزارش‌های مالی</h3><p>آماده برای حسابداری</p></div>
+</section>
+<section id="pricing" class="pricing">
+<div class="plan"><h3>پایه</h3><div class="price" style="font-size:1.8rem;font-weight:700;margin:1rem 0">رایگان</div><p>تا ۵ فاکتور/ماه</p><a href="#" class="btn" style="margin-top:1rem">شروع</a></div>
+<div class="plan"><h3>حرفه‌ای</h3><div class="price" style="font-size:1.8rem;font-weight:700;margin:1rem 0">۹۹ هزار تومان</div><p>نامحدود</p><a href="#" class="btn" style="margin-top:1rem">خرید</a></div>
+</section>
+<footer>&copy; ۱۴۰۵ فاکتوریار</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تم تیره':'تم روشن'};
+</script>
+</body>
+</html>
